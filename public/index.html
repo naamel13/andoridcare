@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AndroidCare — Sistem Pakar Android</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="toast" class="toast"></div>
+  <main id="authView" class="auth-shell">
+    <section class="auth-art">
+      <div class="brand"><span class="brand-mark">A</span><span>AndroidCare</span></div>
+      <div class="art-copy"><span class="eyebrow">SMARTPHONE SOFTWARE EXPERT</span><h1>Kenali masalah.<br><em>Temukan solusi.</em></h1><p>Sistem pakar untuk membantu menganalisis gangguan software smartphone Android menggunakan metode Certainty Factor.</p></div>
+      <div class="art-foot">Diagnosis cerdas · Rekomendasi terarah · Berbasis pengetahuan pakar</div>
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-card">
+        <div class="mobile-brand brand"><span class="brand-mark">A</span><span>AndroidCare</span></div>
+        <div class="auth-tabs"><button class="tab active" id="loginTab">Masuk</button><button class="tab" id="registerTab">Daftar akun</button></div>
+        <h2 id="authTitle">Selamat datang kembali</h2><p class="muted" id="authSubtitle">Masuk untuk melanjutkan ke dashboard Anda.</p>
+        <form id="authForm">
+          <div class="field" id="nameField" hidden><label>Nama lengkap</label><input id="name" placeholder="Nama Anda"></div>
+          <div class="field"><label>Email</label><input id="email" type="email" placeholder="nama@email.com" required></div>
+          <div class="field"><label>Password</label><input id="password" type="password" placeholder="Minimal 8 karakter" required minlength="8"></div>
+          <button class="btn primary full" id="authSubmit">Masuk ke dashboard <span>→</span></button>
+        </form>
+        <div class="auth-note">Dengan masuk, Anda menyetujui penggunaan aplikasi untuk kebutuhan diagnosis awal.</div>
+      </div>
+    </section>
+  </main>
+
+  <div id="appView" class="app-shell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand side-brand"><span class="brand-mark">A</span><span>AndroidCare</span></div>
+      <div class="side-label">MENU UTAMA</div>
+      <nav id="nav"></nav>
+      <div class="side-bottom"><div class="profile-mini"><div class="avatar" id="avatar">A</div><div><strong id="sideName">Pengguna</strong><small id="sideRole">User</small></div></div><button class="logout" id="logoutBtn">↗ Keluar</button></div>
+    </aside>
+    <section class="main-area">
+      <header class="topbar"><button class="menu-toggle" id="menuToggle">☰</button><div><div class="top-kicker">ANDROIDCARE / <span id="crumb">DASHBOARD</span></div><h2 id="pageTitle">Dashboard</h2></div><div class="top-user"><span class="status-dot"></span><span id="topName">Pengguna</span></div></header>
+      <main class="content" id="content"></main>
+      <footer class="footer">© 2026 AndroidCare · Sistem Pakar Diagnosis Gangguan Software Android</footer>
+    </section>
+  </div>
+  <script src="/app.js"></script>
+</body></html>
